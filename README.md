@@ -39,10 +39,10 @@ En esta captura se ve el formulario con el encabezado, los datos del cliente (no
 
 En esta captura se dejó el campo del teléfono vacío y se presionó Calcular. El programa no hace el cálculo y muestra el mensaje "Ingrese el teléfono." para avisar que falta un dato obligatorio.
 
-![Mensaje de validación](imagenes/foto%202.png)
+![Mensaje de validación](imagenes/foto%203.png)
 
 ### Cálculo realizado
 
 En esta captura los datos están completos y se presionó Calcular. Aparece el panel de resumen con el subtotal (RD$ 2,600.00), el descuento del 5% por pagar en efectivo (RD$ 130.00), el recargo (RD$ 0.00) y el total a pagar (RD$ 2,470.00).
 
-![Cálculo realizado](imagenes/foto%203.png)
+![Cálculo realizado](imagenes/foto%202.png)
